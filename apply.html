@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; img-src 'self' file:; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<title>Apply | World Of Bloxburg</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#006635;--deep:#004423;--white:#fff;--mint:#eaf4ee;--ink:#0d2b1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font:1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.1;margin:0 0 .5rem}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+header,footer{background:var(--green);color:var(--white)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1.75rem;padding-top:1rem;padding-bottom:1rem;background:var(--deep);max-width:none}
+nav span{opacity:.6}
+nav a{color:var(--white);text-decoration:none;font-weight:700}
+nav a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+.hero{text-align:center;padding-bottom:2.5rem}
+.hero img{width:min(100%,26rem);display:block;margin:auto}
+.hero h1{font-size:clamp(1.8rem,5vw,2.8rem)}
+.button{display:inline-block;margin:.4rem;padding:.75rem 1.5rem;border:2px solid var(--green);border-radius:99px;background:var(--green);color:var(--white);font-weight:700;text-decoration:none}
+header .button{background:var(--white);border-color:var(--white);color:var(--green)}
+section{padding-top:3rem;padding-bottom:1rem}
+h2{font-size:2rem;color:var(--green)}
+.news{margin-bottom:1rem;background:var(--mint);border-left:8px solid var(--green);padding:1.5rem}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:1rem}
+.queen{text-align:center}
+.queen div{aspect-ratio:3/4;background:var(--mint);border-radius:99px 99px 0 0;margin-bottom:.5rem}
+footer{margin-top:3rem;padding:1.5rem 0;font-size:.85rem;text-align:center}
+.news h3{font-size:1.4rem}
+.queen img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+form{max-width:34rem;margin:2rem auto;background:var(--mint);border-top:8px solid var(--green);padding:1.5rem}
+label,legend{display:block;font-weight:700}
+input[type=text]{width:100%;margin:.3rem 0 1.25rem;padding:.7rem;font:inherit;border:2px solid var(--green);border-radius:.4rem}
+fieldset{border:0;padding:0;margin:0 0 1rem}
+fieldset label{display:inline-block;margin-right:1.5rem}
+input[type=radio]{accent-color:var(--green)}
+button{font:inherit;cursor:pointer}
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;width:100%}
+form h1{font-size:2rem;margin-bottom:1.25rem}
+label,legend{font-size:1.2rem;line-height:1.4}
+input[type=text]{margin:.4rem 0 1.25rem;padding:.45rem .65rem;font-size:1rem}
+fieldset label{font-size:1.05rem;font-weight:400;margin-top:.4rem}
+.side.wrap{position:fixed;inset:0 auto 0 0;width:11rem;margin:0;padding:1rem 1.25rem;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:1rem;background:var(--deep)}
+body{padding-left:11rem}
+.side .back{font-size:1.8rem;line-height:1}
+@media(max-width:40rem){body{padding-left:0}.side.wrap{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center}}
+.side.wrap{width:3.75rem;padding:1rem 0;gap:.25rem;overflow:hidden;z-index:5;transition:width .25s ease}
+.side.wrap:hover,.side.wrap:focus-within{width:12rem}
+body{padding-left:3.75rem}
+.side .item,.side .back{display:flex;align-items:center;gap:1rem;width:12rem;padding:.6rem 1.15rem;color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.side svg{flex:none;width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.side b{opacity:0;transform:translateX(-.5rem);transition:opacity .2s,transform .25s}
+.side:hover b,.side:focus-within b{opacity:1;transform:none}
+.side a.item:hover{background:var(--green)}
+@media(hover:none) and (min-width:40.01rem){.side.wrap{width:12rem}body{padding-left:12rem}.side b{opacity:1;transform:none}}
+@media(max-width:40rem){body{padding-left:0}.side.wrap,.side.wrap:hover,.side.wrap:focus-within{width:auto}.side .item,.side .back{width:auto;gap:.4rem;padding:.4rem .6rem}.side b{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.side.wrap,.side b{transition:none}}
+h1{font-size:2.5rem;margin-top:2rem}
+.news{margin-bottom:1rem}
+.queen img{width:100%;aspect-ratio:3/4;object-fit:cover}
+li{margin-bottom:.4rem}
+.winner{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.5rem;margin-bottom:2rem}
+.winner img,.winner .blank{width:100%;aspect-ratio:4/3;object-fit:cover}
+.winner .blank{background:#fff}
+.winner blockquote{margin:0;font-style:italic}
+.queen img,.queen .blank{aspect-ratio:1;border-radius:.4rem;width:100%}
+.winner img,.winner .blank{aspect-ratio:4/3}
+iframe{width:100%;height:75vh;border:0}
+dialog{width:min(92vw,30rem);border:0;border-top:10px solid var(--green);border-radius:1rem;padding:1.5rem;color:var(--ink)}
+dialog::backdrop{background:rgba(0,40,20,.75)}
+dialog label{display:block;font-size:1.05rem;margin-bottom:1rem}
+button.button{font:inherit;font-weight:700;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+</style>
+</head>
+<body>
+<header><nav class="wrap side" aria-label="Main">
+    <a class="back" href="index.html" aria-label="Back to home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></a>
+    <a href="index.html" class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v10h14V10"/></svg><b>Home</b></a>
+    <a href="seasons.html" class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H3c0 4 2 5 4 5M17 6h4c0 4-2 5-4 5M12 14v6M8 20h8"/></svg><b>Seasons</b></a>
+    <a href="apply.html" class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg><b>Apply</b></a>
+    <a href="about.html" class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v6M12 7v1"/></svg><b>About</b></a>
+  </nav></header>
+<main class="wrap">
+  <h1>Season 3 applications</h1>
+  <div class="news"><p>Filming takes place over a few weeks between February and March 2027. Read our expectations before you apply.</p></div>
+  <button class="button" id="start" type="button">Read the expectations</button>
+  <p id="result" role="status"></p>
+  <dialog id="popup" aria-labelledby="pop-title">
+    <p id="count"></p>
+    <h2 id="pop-title"></h2>
+    <p id="pop-text"></p>
+    <label><input type="checkbox" id="agree"> I understand and agree</label>
+    <button class="button" id="next" type="button">Next</button>
+    <button class="button" id="close" type="button">Close</button>
+  </dialog>
+</main>
+<footer><div class="wrap">Unofficial fan project. Not affiliated with RuPaul’s Drag Race, World of Wonder, Roblox or Welcome to Bloxburg.</div></footer>
+<script src="apply.js"></script>
+</body>
+</html>
